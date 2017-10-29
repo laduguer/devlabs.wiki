@@ -9,4 +9,4 @@ Access is restricted to owners of a @realdolmen.com e-mail address.
 Pull requests will be reviewed and accepted. This is way of working is handy to get an extra check if you feel unsure about changing the master (develop) branch. 
 
 
-_All commits will be review via pull request to the release branch_
+_All commits will be reviewed via pull request to the release branch_
